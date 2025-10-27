@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Gracie Abrams - My Favorite Artists</title>
+  <style>   
+     body {
+      margin: auto;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background: #111;
+      color: #f5f5f5;
+    }
+
+    header {
+      background: #222;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: auto;
+      font-size: 3rem;
+      color: #ff4081; 
+    }
+
+    nav {
+      background: #333;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 15px 0;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #ff4081;
+    }
+
+    main {
+      max-width: 1200px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+    section {
+      margin-bottom: 50px;
+    }
+
+    h2 {
+      border-bottom: 2px solid #ff4081;
+      padding-bottom: 10px;
+      margin-bottom: 20px;
+      font-size: 2rem;
+    }
+
+    .artist-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .artist-card {
+      background: #222;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+      text-align: center;
+    }
+
+    .artist-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 15px rgba(0,0,0,0.6);
+    }
+
+    .artist-card img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+      transition: transform 0.3s ease, filter 0.3s ease;
+    }
+
+    .artist-card img:hover {
+      transform: scale(1.05);
+      filter: brightness(1.1);
+    }
+
+    .artist-card h3 {
+      margin: 15px 0;
+      color: #ff4081;
+    }
+
+    footer {
+      background: #222;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+      margin-top: 40px;
+    }
+    
+    .gallery {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+    }
+
+    .photo-frame {
+    background: pink;
+    padding: 10px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(255, 182, 193, 0.6);
+    position: relative;
+    }
+
+    .photo-frame img {
+    width: 200px;   
+    height: 250px;  
+    object-fit: cover;
+    border-radius: 8px;
+    }
+
+    
+    .photo-frame::before {
+    content: "📌";
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 24px;
+    }
+</style>
+</head>
+<body>
+  <header>
+    <h1>🎵 Gracie Abrams</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About the Author</a>
+      <a href="artist1.html">Taylor Swift</a>
+      <a href="artist2.html">Henry Moodie</a>
+      <a href="artist3.html">Gracie Abrams</a>
+      <a href="artist4.html">Olivia Rodrigo</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section>
+      <h2>About Gracie Abrams</h2>
+      <p>
+        Gracie Abrams is an American singer-songwriter known for her delicate voice and emotional storytelling. 
+        She first gained recognition by sharing her music online and has since released several projects that 
+        highlight her intimate and honest songwriting. Her music often explores themes of heartbreak, reflection, and growing up.
+      </p>
+    </section>
+
+    <section>
+      <h2>Why I Listen</h2>
+      <p>
+        I listen to Gracie Abrams because her songs feel like conversations with a close friend. I also like how she sings her songs, though she often gets hated for it.  
+        She captures emotions in such a real and vulnerable way that makes me feel seen and understood.
+
+    <section>
+      <h2>Favorite Song</h2>
+      <p>
+        My favorite Gracie Abrams song is <em>“Best.”</em> 
+        I connect with it because of how honest it feels about regret and self-reflection.  
+        Whenever I listen to it, I feel like it pushes me to look back on my own choices and learn from them.  
+        The song is raw and personal, and that’s why it stands out to me the most.
+      </p>
+    </section>
+
+    <section>
+      <h2>Gallery</h2>
+      <div class="gallery">
+        <div class="photo-frame">
+          <img src="https://i.pinimg.com/736x/1b/87/ca/1b87caeb7b807163b5a9f5d3097ad7fb.jpg" alt="Gracie Abrams photo 1">
+        </div>
+        <div class="photo-frame">
+          <img src="https://i.pinimg.com/1200x/0a/e5/bb/0ae5bbae06147eaf35a7167a48264bc9.jpg" alt="Gracie Abrams photo 2">
+        </div>
+        <div class="photo-frame">
+          <img src="https://i.pinimg.com/1200x/c7/83/9c/c7839c1859853ba80b500a364536c570.jpg" alt="Gracie Abrams photo 3">
+        </div>
+      </div>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2025 My Music Magazine | Made with ❤️ by Gab</p>
+  </footer>
+</body>
+</html>

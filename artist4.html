@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Olivia Rodrigo</title>
+  <style>   
+     body {
+      margin: auto;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background: #111;
+      color: #f5f5f5;
+    }
+
+    header {
+      background: #222;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: auto;
+      font-size: 3rem;
+      color: #ff4081; 
+    }
+
+    nav {
+      background: #333;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 15px 0;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #ff4081;
+    }
+
+    main {
+      max-width: 1200px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+    section {
+      margin-bottom: 50px;
+    }
+
+    h2 {
+      border-bottom: 2px solid #ff4081;
+      padding-bottom: 10px;
+      margin-bottom: 20px;
+      font-size: 2rem;
+    }
+
+    .artist-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .artist-card {
+      background: #222;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+      text-align: center;
+    }
+
+    .artist-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 15px rgba(0,0,0,0.6);
+    }
+
+    .artist-card img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+      transition: transform 0.3s ease, filter 0.3s ease;
+    }
+
+    .artist-card img:hover {
+      transform: scale(1.05);
+      filter: brightness(1.1);
+    }
+
+    .artist-card h3 {
+      margin: 15px 0;
+      color: #ff4081;
+    }
+
+    footer {
+      background: #222;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+      margin-top: 40px;
+    }
+    
+    .gallery {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+    }
+
+    .photo-frame {
+    background: pink;
+    padding: 10px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(255, 182, 193, 0.6);
+    position: relative;
+    }
+
+    .photo-frame img {
+    width: 200px;   
+    height: 250px;  
+    object-fit: cover;
+    border-radius: 8px;
+    }
+
+    
+    .photo-frame::before {
+    content: "📌";
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 24px;
+    }
+</style>
+</head>
+<body>
+  <header>
+    <h1>🎵 Olivia Rodrigo</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About the Author</a>
+      <a href="artist1.html">Taylor Swift</a>
+      <a href="artist2.html">Henry Moodie</a>
+      <a href="artist3.html">Gracie Abrams</a>
+      <a href="artist4.html">Olivia Rodrigo</a>
+    </nav>
+  </header>
+
+  <main class="artist-page">
+    <section>
+      <h2>About Olivia Rodrigo</h2>
+      <p>
+        Olivia Rodrigo is an American singer-songwriter and actress who rose to fame with her debut single “drivers license” in 2021. Since then, she has become one of the biggest young pop stars in the world, earning Grammy Awards and worldwide recognition. Her albums SOUR and GUTS showcase her raw storytelling and ability to capture the struggles of growing up.
+      </p>
+    </section>
+
+    <section>
+      <h2>Why I Listen</h2>
+      <p>
+        Olivia Rodrigo is my top 1 artist forever and ever because she’s so relatable. She doesn’t just write songs for teens—she makes music <em>about</em> what it actually feels like to be one. Whenever I’m crying or going through something, her lyrics make me feel understood, like someone finally put my emotions into words.
+      </p>
+    </section>
+
+    <section>
+      <h2>Favorite Song</h2>
+      <p>
+        My favorite Olivia Rodrigo song is<em> “making the bed.”</em> I connect with it deeply because it captures that feeling of being stuck in your own emotions and realizing that sometimes you’re the reason behind the weight you carry. Even though it’s heavy, the song makes me feel seen and understood, which is why it will always stand out to me.
+      </p>
+    </section>
+
+    <section>
+      <h2>Gallery</h2>
+      <div class="gallery">
+        <div class="photo-frame">
+          <img src="https://i.pinimg.com/736x/07/3c/95/073c95adcf3977583d86ad493832a4b2.jpg" alt="Olivia Rodrigo photo 1">
+        </div>
+        <div class="photo-frame">
+          <img src="https://i.pinimg.com/1200x/95/5a/b0/955ab05b8f539326ed9b948718b74ab0.jpg" alt="Olivia Rodrigo photo 2">
+        </div>
+        <div class="photo-frame">
+          <img src="https://i.pinimg.com/736x/0b/6b/af/0b6baf8f29538cf4741257eea61e37bc.jpg" alt="Olivia Rodrigo photo 3">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 My Music Magazine | Made with ❤️ by Gab</p>
+  </footer>
+</body>
+</html>
